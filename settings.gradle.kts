@@ -6,10 +6,10 @@ pluginManagement {
 }
 
 dependencyResolutionManagement {
-    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositoriesMode.set(RepositoriesMode.PREFER_PROJECT)
     repositories {
         mavenCentral()
     }
 }
 
-rootProject.name = "kotlin-full-groove-room"
+rootProject.name = "kotlin-groove-room"
